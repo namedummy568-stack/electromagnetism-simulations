@@ -1,0 +1,1 @@
+Project for simulating electromagnetic fields in composite materials.
